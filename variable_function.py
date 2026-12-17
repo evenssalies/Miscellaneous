@@ -2,7 +2,7 @@
 #   Objets :            5 et lambda
 
 #   y est une variable à valeur numérique : fait référence à l'objet 5 placé en mémoire
-const = 1
+const = 2
 print(const)
 
 #   f est une variable à valeur fonctionnelle : fait référence à la fonction lambda placée en mémoire
